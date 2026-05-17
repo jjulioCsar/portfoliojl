@@ -7,8 +7,10 @@ import cert2 from '../assets/certificates/Implementação_de_Negócios_Inovadore
 import cert3 from '../assets/certificates/Modelagem_de_Projetos_de_Inovação-Certificado_4061.webp';
 import cert4 from '../assets/certificates/Criatividade_e_Ideação_em_Projetos_de_Inovação-Certificado_4058.webp';
 import cert5 from '../assets/certificates/Desvendando_a_Indústria_4.0___Visão_Geral-Certificado_4059_page-0001.webp';
+import cert6 from '../assets/certificates/novo-mercado.jpeg';
 
 const certs = [
+    { title: "Certificação Social Media", org: "O Novo Mercado", img: cert6 },
     { title: "Inteligência Artificial na Prática", org: "IEL/AL", img: cert1 },
     { title: "Implementação de Negócios Inovadores", org: "SENAI Alagoas", img: cert2 },
     { title: "Modelagem de Projetos de Inovação", org: "SENAI Alagoas", img: cert3 },
@@ -26,7 +28,7 @@ const educationData = [
     {
         degree: "Certificação Social Media",
         school: "O Novo Mercado",
-        period: "2025 - Até o momento",
+        period: "Concluído em 06/2026",
         highlights: ["Estratégia de Conteúdo", "Gestão de Comunidades e Ads"]
     },
     {

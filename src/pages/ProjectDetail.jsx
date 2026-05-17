@@ -156,7 +156,7 @@ const ProjectDetail = () => {
                                         <h4>Design & Identidade Visual Extrapolando o Digital</h4>
                                         <p>Peças criadas com foco em branding físico, expandindo o posicionamento da marca e gerando autoridade visual pelo mundo a fora.</p>
                                     </div>
-                                    <div className="gallery-showcase">
+                                    <div className={`gallery-showcase ${project.gallery.length === 1 ? 'single-image' : project.gallery.length % 2 === 0 ? 'even-gallery' : 'odd-gallery'}`}>
                                         {project.gallery.map((item, idx) => (
                                             <div key={idx} className="gallery-item-standalone css-hover-lift">
                                                 <img

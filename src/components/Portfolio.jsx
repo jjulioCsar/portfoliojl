@@ -15,6 +15,11 @@ import injetech1 from '../assets/projects/injetech-1.png';
 import injetech2 from '../assets/projects/injetech-2.png';
 import injetech3 from '../assets/projects/injetech-3.png';
 import injetech4 from '../assets/projects/injetech-4.png';
+import tw1 from '../assets/projects/taywan/TW 1 (1).jpg';
+import tw2 from '../assets/projects/taywan/TW 2 (1).jpg';
+import tw3 from '../assets/projects/taywan/TW 3 (1).jpg';
+import tw4 from '../assets/projects/taywan/TW 4 (1).jpg';
+import recanto3 from '../assets/projects/recanto/Frame-2.png';
 
 const portfolioImages = [
     { id: 1, src: injetech1, title: "Post Injetech 1", category: "DESIGN" },
@@ -29,6 +34,11 @@ const portfolioImages = [
     { id: 10, src: img6, title: "Post social media Tech Plast", category: "DESIGN" },
     { id: 11, src: img7, title: "Anúncio de promoção", category: "DESIGN" },
     { id: 12, src: img8, title: "Campanha Black Friday", category: "DESIGN" },
+    { id: 13, src: tw1, title: "Post Taywan 1", category: "DESIGN" },
+    { id: 14, src: tw2, title: "Post Taywan 2", category: "DESIGN" },
+    { id: 15, src: tw3, title: "Post Taywan 3", category: "DESIGN" },
+    { id: 16, src: tw4, title: "Post Taywan 4", category: "DESIGN" },
+    { id: 17, src: recanto3, title: "Post Recanto", category: "DESIGN" },
 ];
 
 const Portfolio = ({ openLightbox }) => {

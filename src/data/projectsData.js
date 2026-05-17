@@ -6,6 +6,26 @@ import taywanLogo from '../assets/logos/logo_taywan.png';
 import truckTampImage from '../assets/cases/truck-tamp.png';
 import truckTechImage from '../assets/cases/truck-tech.png';
 
+// Taywan
+import tw1 from '../assets/projects/taywan/TW 1 (1).jpg';
+import tw2 from '../assets/projects/taywan/TW 2 (1).jpg';
+import tw3 from '../assets/projects/taywan/TW 3 (1).jpg';
+import tw4 from '../assets/projects/taywan/TW 4 (1).jpg';
+import twBeforeAfter from '../assets/projects/taywan/Group 505.png';
+import twApp from '../assets/projects/taywan/app taywan.png';
+
+// Recanto
+import recantoLogo from '../assets/projects/recanto/logo-high.png';
+import recanto1 from '../assets/projects/recanto/Frame.png';
+import recanto2 from '../assets/projects/recanto/Frame-1.png';
+import recanto3 from '../assets/projects/recanto/Frame-2.png';
+
+// Teo Motos
+import teoLogo from '../assets/projects/teomotos/LOGO.jpg';
+import teo1 from '../assets/projects/teomotos/perfil.jpeg';
+import teo2 from '../assets/projects/teomotos/capa-reels.jpg';
+import teo3 from '../assets/projects/teomotos/site-mockup.png';
+
 export const projectsData = {
     'tech-plast': {
         id: 'tech-plast',
@@ -198,30 +218,159 @@ export const projectsData = {
         title: 'Autoridade e Credibilidade Online',
         subtitle: 'Taywan Nascimento',
         sector: 'Serviços Profissionais',
-        listDesc: 'Unificação de serviços e posicionamento de autoridade para profissional de alta performance.',
+        listDesc: 'Gestão de Redes Sociais, Edição de Vídeos, Criação de Conteúdo e Desenvolvimento de Aplicativo Exclusivo.',
         siteUrl: 'https://www.teamtaywannascimento.com.br',
         heroImage: taywanLogo,
-        context: "Este projeto foi criado com o intuito de unificar todos os serviços e tabelas do Taywan em um site profissional que passasse autoridade e credibilidade.",
+        context: "Este projeto foi criado com o intuito de unificar todos os serviços e tabelas do Taywan em um site profissional que passasse autoridade e credibilidade. Além disso, atuei na gestão de redes sociais (design, edição de vídeo e posts) e desenvolvi um aplicativo exclusivo, estilo mfit, para que os alunos pudessem ter uma experiência premium na gestão de treinos e nutrição.",
         resultsDescription: "Resultados de Posicionamento",
         strategy: [
             "Arquitetura de Informação para Serviços",
+            "Gestão Completa de Redes Sociais e Vídeos",
+            "Desenvolvimento de Aplicativo Próprio de Treinos",
             "Design Focado em Autoridade Profissional",
-            "Otimização de Conversão para Agendamentos",
-            "Unificação de Canais de Atendimento"
+            "Otimização de Conversão para Agendamentos"
         ],
         metrics: [
             {
-                value: 'Premium',
-                label: 'Posicionamento',
-                highlight: 'Design de alta autoridade',
+                value: 'App',
+                label: 'Plataforma Própria',
+                highlight: 'Gestão de Treino e Nutrição',
                 featured: true
             },
             {
-                value: 'Unificado',
-                label: 'Ecossistema',
-                highlight: 'Todos os serviços em um só lugar'
+                value: 'Social',
+                label: 'Conteúdo Premium',
+                highlight: 'Reels e Posts de alta conversão'
             }
         ],
-        highlight: 'A plataforma do Taywan Nascimento agora funciona como seu principal ativo de vendas, filtrando leads e consolidando sua imagem como referência no setor.'
+        highlight: 'A união do site, redes sociais e aplicativo próprio transformou o Taywan Nascimento em uma verdadeira grife no mercado fitness, retendo alunos e atraindo novos clientes com um posicionamento impecável.',
+        gallery: [
+            {
+                src: tw1,
+                title: 'Estratégia de Redes Sociais',
+                alt: 'Carrossel Taywan Nascimento 1'
+            },
+            {
+                src: tw2,
+                title: 'Estratégia de Redes Sociais',
+                alt: 'Carrossel Taywan Nascimento 2'
+            },
+            {
+                src: tw3,
+                title: 'Estratégia de Redes Sociais',
+                alt: 'Carrossel Taywan Nascimento 3'
+            },
+            {
+                src: tw4,
+                title: 'Estratégia de Redes Sociais',
+                alt: 'Carrossel Taywan Nascimento 4'
+            },
+            {
+                src: twBeforeAfter,
+                title: 'Evolução Visual (Antes e Depois)',
+                alt: 'Comparativo do Instagram Antes e Depois'
+            },
+            {
+                src: twApp,
+                title: 'Aplicativo Próprio',
+                alt: 'Interface do Aplicativo Exclusivo Taywan Nascimento'
+            }
+        ]
+    },
+    'recanto-feijoeiro': {
+        id: 'recanto-feijoeiro',
+        title: 'Rebranding Visual e Experiência Digital',
+        subtitle: 'Recanto Feijoeiro',
+        sector: 'Gastronomia',
+        listDesc: 'Rebranding completo, gestão de redes sociais, organização de destaques e criação de cardápio digital interativo.',
+        siteUrl: 'https://www.recantofeijoeiro.com.br',
+        heroImage: recantoLogo,
+        context: "O Recanto Feijoeiro precisava modernizar sua presença digital e melhorar a experiência de consumo dos clientes. Atuei no rebranding completo do visual da marca, cuidando do design dos posts e organização estratégica dos destaques no Instagram. Além disso, desenvolvi um cardápio digital prático e esteticamente atraente para facilitar os pedidos.",
+        resultsDescription: "Impacto no Posicionamento",
+        strategy: [
+            "Rebranding Visual Completo",
+            "Gestão de Redes Sociais e Planejamento de Posts",
+            "Organização Estratégica de Destaques",
+            "Desenvolvimento de Cardápio Digital Interativo"
+        ],
+        metrics: [
+            {
+                value: 'Brand',
+                label: 'Rebranding',
+                highlight: 'Identidade visual modernizada',
+                featured: true
+            },
+            {
+                value: 'Digital',
+                label: 'Experiência do Cliente',
+                highlight: 'Cardápio ágil e responsivo'
+            }
+        ],
+        highlight: 'A nova identidade do Recanto Feijoeiro e a facilidade do cardápio digital elevaram a percepção de valor da marca, tornando o processo de escolha dos clientes muito mais fluido e alinhado com um visual apetitoso.',
+        gallery: [
+            {
+                src: recanto1,
+                title: 'Nova Identidade Visual',
+                alt: 'Visual atualizado do Recanto Feijoeiro'
+            },
+            {
+                src: recanto2,
+                title: 'Cardápio Digital',
+                alt: 'Interface do Cardápio Digital Interativo'
+            },
+            {
+                src: recanto3,
+                title: 'Gestão de Redes Sociais',
+                alt: 'Artes e destaques do Instagram'
+            }
+        ]
+    },
+    'teo-motos': {
+        id: 'teo-motos',
+        title: 'Aceleração de Vendas Digitais',
+        subtitle: 'Téo Motos',
+        sector: 'Setor Automotivo',
+        listDesc: 'Rebranding visual, desenvolvimento de site, gestão de redes sociais e campanhas de tráfego pago.',
+        siteUrl: 'https://www.teomotos.com.br',
+        heroImage: teoLogo,
+        context: "O objetivo com a Téo Motos foi criar uma verdadeira máquina de captação digital. O trabalho abrangeu um ecossistema 360º: rebranding visual da marca, criação de um site voltado para conversão, gestão diária de redes sociais (agregando valor ao estoque) e estratégias agressivas de tráfego pago para geração de leads qualificados.",
+        resultsDescription: "Resultados de Vendas e Posicionamento",
+        strategy: [
+            "Desenvolvimento de Website Otimizado",
+            "Rebranding Visual e Nova Identidade",
+            "Gestão Profissional de Redes Sociais",
+            "Campanhas de Tráfego Pago (Geração de Leads)"
+        ],
+        metrics: [
+            {
+                value: 'Leads',
+                label: 'Tráfego Pago',
+                highlight: 'Campanhas de alta conversão',
+                featured: true
+            },
+            {
+                value: '360º',
+                label: 'Atuação Completa',
+                highlight: 'Site, Social Media e Anúncios'
+            }
+        ],
+        highlight: 'Ao unir um site rápido, tráfego pago estratégico e uma vitrine impecável nas redes sociais, a Téo Motos consolidou uma presença digital focada 100% em conversão e fechamento de negócios.',
+        gallery: [
+            {
+                src: teo1,
+                title: 'Presença Digital',
+                alt: 'Visual das redes sociais da Téo Motos'
+            },
+            {
+                src: teo2,
+                title: 'Capa e Design de Reels',
+                alt: 'Estratégia de conteúdo em vídeo'
+            },
+            {
+                src: teo3,
+                title: 'Website de Conversão',
+                alt: 'Catálogo digital de motos otimizado'
+            }
+        ]
     }
 };
