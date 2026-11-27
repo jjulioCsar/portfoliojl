@@ -24,6 +24,8 @@ export const CONTATO = {
     linkedin: 'https://www.linkedin.com/in/juliodevmkt/',
     instagram: 'https://www.instagram.com/juliodev.mkt/',
     github: 'https://github.com/jjulioCsar',
+    email: 'jc.csar7@gmail.com',
+    curriculo: '/curriculo-julio-cesar.pdf',
 };
 
 /** A faixa de resultados logo abaixo do topo. */

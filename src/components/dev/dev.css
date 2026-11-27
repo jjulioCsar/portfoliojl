@@ -132,3 +132,20 @@
 .dev-secao p, .dev-numeros p { max-width: none; margin-left: 0; margin-right: 0; }
 .dev-setor p, .dev-seguranca p, .dev-processo p, .dev-origem p, .dev-papel, .dev-nota { margin-bottom: 0; }
 .dev-projeto p, .dev-videos p { margin-bottom: 1.25rem; }
+
+/* ── desenho da arquitetura (computador) / camadas em lista (celular) ── */
+.arq { margin: 0 0 1rem; border: var(--bento-border); border-radius: var(--bento-radius); background: var(--bg-card); padding: 1.5rem; }
+.arq svg { width: 100%; height: auto; display: block; }
+.arq-caixa { fill: rgba(255,255,255,.03); stroke: rgba(255,255,255,.16); stroke-width: 1.5; }
+.arq-destaque { fill: rgba(65,105,225,.10); stroke: rgba(65,105,225,.65); }
+.arq-titulo { fill: #fff; font-size: 20px; font-weight: 700; font-family: 'Inter', sans-serif; }
+.arq-linha { fill: var(--text-secondary); font-size: 15px; font-family: 'Inter', sans-serif; }
+.arq-rotulo { fill: var(--primary-text); font-size: 13px; font-family: 'JetBrains Mono', ui-monospace, monospace; }
+.arq-seta { fill: none; stroke: var(--primary-color); stroke-width: 2; }
+.arq-tracejada { stroke-dasharray: 6 6; }
+.arq-ponta { fill: var(--primary-color); }
+.dev-arquitetura-celular { display: none; }
+@media (max-width: 760px) {
+  .arq { display: none; }
+  .dev-arquitetura-celular { display: flex; }
+}
