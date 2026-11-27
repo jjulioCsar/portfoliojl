@@ -82,7 +82,17 @@
     flex-direction: column;
     gap: 5px;
     cursor: pointer;
+    /* agora é <button>: tira o visual padrão e garante alvo de toque de 44px */
+    background: none;
+    border: 0;
+    padding: 10px;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
 }
+.mobile-menu-btn .bar { display: block; }
+.mobile-menu-btn:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 2px; border-radius: 8px; }
 
 .mobile-menu-btn .bar {
     width: 25px;
@@ -142,3 +152,5 @@
         transform: translateY(-8px) rotate(-45deg);
     }
 }
+/* 27/11/2026: os rótulos do menu não quebram linha (em tela média viravam 2–3 linhas) */
+.nav-link { white-space: nowrap; }

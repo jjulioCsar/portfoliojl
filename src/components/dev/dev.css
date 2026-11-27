@@ -1,0 +1,134 @@
+/* Seções do portfólio de desenvolvedor (27/11/2026). Mesma paleta do site: preto, azul royal, Inter; mono nos rótulos. */
+.dev-secao { padding: 7rem 0; }
+.dev-secao-alt { background: var(--bg-alt); }
+
+.dev-rotulo {
+  display: inline-block;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--primary-color);
+  margin-bottom: 0.75rem;
+}
+.dev-cabecalho { max-width: 760px; margin-bottom: 3rem; }
+.dev-cabecalho h2 { font-size: clamp(2rem, 4.2vw, 3.2rem); line-height: 1.05; margin-bottom: 1rem; }
+.dev-cabecalho p { color: var(--text-secondary); font-size: 1.1rem; line-height: 1.65; }
+.dev-subtitulo { font-size: 1.4rem; margin: 4rem 0 1.5rem; }
+
+/* ── faixa de resultados ── */
+.dev-numeros { padding: 3rem 0; border-top: var(--bento-border); border-bottom: var(--bento-border); background: var(--bg-alt); }
+.dev-numeros-grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.dev-numero strong { display: block; font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 900; color: var(--text-main); line-height: 1; letter-spacing: -0.03em; }
+.dev-numero span { display: block; margin-top: 0.6rem; font-weight: 600; color: var(--text-main); line-height: 1.35; }
+.dev-numero small { display: block; margin-top: 0.25rem; color: var(--text-secondary); font-size: 0.9rem; }
+
+/* ── TP System ── */
+.dev-tp-topo { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2rem; align-items: center; }
+.dev-papel { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.65; border-left: 3px solid var(--primary-color); padding-left: 1.25rem; }
+.dev-tamanho { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(255,255,255,.08); border: var(--bento-border); border-radius: var(--bento-radius); overflow: hidden; }
+.dev-tamanho li { background: var(--bg-main); padding: 1.25rem; }
+.dev-tamanho strong { display: block; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 1.6rem; color: var(--text-main); }
+.dev-tamanho span { color: var(--text-secondary); font-size: 0.9rem; }
+
+.dev-setores { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.dev-setor { border: var(--bento-border); border-radius: 18px; padding: 1.25rem; background: var(--bg-card); }
+.dev-setor h4 { font-size: 1rem; margin-bottom: 0.4rem; }
+.dev-setor p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.5; }
+
+.dev-arquitetura { display: flex; flex-direction: column; gap: 0.75rem; }
+.dev-camada { display: grid; grid-template-columns: 160px 1fr; gap: 1rem; align-items: center; border: var(--bento-border); border-radius: 16px; padding: 1rem 1.25rem; background: var(--bg-card); }
+.dev-camada-nome { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.85rem; color: var(--primary-color); }
+.dev-camada-itens { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.dev-camada-itens span { font-size: 0.92rem; color: var(--text-main); padding: 0.3rem 0.75rem; border-radius: 999px; background: rgba(65,105,225,.12); border: 1px solid rgba(65,105,225,.3); }
+
+.dev-seguranca { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.dev-seguranca li { border: var(--bento-border); border-radius: 18px; padding: 1.5rem; background: var(--bg-card); }
+.dev-seguranca h4 { font-size: 1.05rem; margin-bottom: 0.5rem; }
+.dev-seguranca p { color: var(--text-secondary); font-size: 0.95rem; line-height: 1.55; }
+
+.dev-ia-origem { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; margin-top: 1rem; }
+.dev-ia ul { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; }
+.dev-ia li { color: var(--text-secondary); line-height: 1.6; padding-left: 1.25rem; position: relative; }
+.dev-ia li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 7px; height: 7px; border-radius: 50%; background: var(--primary-color); }
+.dev-origem p { color: var(--text-secondary); line-height: 1.65; }
+.dev-nota { margin-top: 3rem; color: var(--text-secondary); font-size: 0.9rem; opacity: 0.85; }
+
+/* ── projetos ── */
+.dev-projetos { display: flex; flex-direction: column; gap: 2rem; }
+.dev-projeto { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2.5rem; align-items: center; border: var(--bento-border); border-radius: var(--bento-radius); padding: 2rem; background: var(--bg-card); }
+.dev-projeto:nth-child(even) .dev-projeto-imagem { order: 2; }
+.dev-projeto-imagem img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 14px; border: var(--bento-border); }
+.dev-projeto h3 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+.dev-projeto p { color: var(--text-secondary); line-height: 1.65; margin-bottom: 1.25rem; }
+
+.dev-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
+.dev-chips li { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.8rem; color: var(--text-main); padding: 0.3rem 0.7rem; border-radius: 8px; background: rgba(255,255,255,.06); border: var(--bento-border); }
+
+.dev-link { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--primary-color); font-weight: 600; text-decoration: none; }
+.dev-link:hover, .dev-link:focus-visible { text-decoration: underline; }
+
+.dev-videos { display: grid; grid-template-columns: 1fr 1.2fr; gap: 2.5rem; align-items: center; margin-top: 2rem; border: var(--bento-border); border-radius: var(--bento-radius); padding: 2rem; background: var(--bg-card); }
+.dev-videos h3 { font-size: 1.8rem; margin-bottom: 0.75rem; }
+.dev-videos p { color: var(--text-secondary); line-height: 1.65; margin-bottom: 1.25rem; }
+.dev-videos-quadros { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.dev-videos-quadros img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 12px; border: var(--bento-border); }
+.dev-videos-quadros span { display: block; margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-secondary); line-height: 1.35; }
+
+.dev-sites { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.dev-site { display: flex; flex-direction: column; gap: 0.35rem; text-decoration: none; color: inherit; border-radius: 16px; padding: 0.75rem; border: var(--bento-border); background: var(--bg-card); transition: var(--transition); }
+.dev-site:hover, .dev-site:focus-visible { border-color: rgba(65,105,225,.5); transform: translateY(-3px); }
+.dev-site img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-radius: 10px; margin-bottom: 0.4rem; }
+.dev-site-nome { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 700; }
+.dev-site-texto { color: var(--text-secondary); font-size: 0.9rem; }
+
+/* ── stack ── */
+.dev-stack { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.dev-stack-grupo { border: var(--bento-border); border-radius: 18px; padding: 1.5rem; background: var(--bg-card); }
+.dev-stack-grupo h3 { font-size: 1.05rem; margin-bottom: 1rem; }
+.dev-stack-grupo .dev-chips { margin-bottom: 0; }
+
+/* ── processo ── */
+.dev-processo { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.dev-processo li { border-top: 2px solid rgba(65,105,225,.5); padding-top: 1.25rem; }
+.dev-passo { font-family: 'JetBrains Mono', ui-monospace, monospace; color: var(--primary-color); font-size: 0.9rem; }
+.dev-processo h3 { font-size: 1.15rem; margin: 0.5rem 0; }
+.dev-processo p { color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem; }
+
+/* ── responsivo ── */
+@media (max-width: 1024px) {
+  .dev-setores { grid-template-columns: repeat(2, 1fr); }
+  .dev-seguranca, .dev-stack, .dev-sites { grid-template-columns: repeat(2, 1fr); }
+  .dev-processo { grid-template-columns: repeat(2, 1fr); }
+  .dev-tp-topo, .dev-ia-origem, .dev-projeto, .dev-videos { grid-template-columns: 1fr; }
+  .dev-projeto:nth-child(even) .dev-projeto-imagem { order: 0; }
+}
+@media (max-width: 640px) {
+  .dev-secao { padding: 4.5rem 0; }
+  .dev-numeros-grade { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .dev-setores, .dev-seguranca, .dev-stack, .dev-sites, .dev-processo { grid-template-columns: 1fr; }
+  .dev-tamanho { grid-template-columns: repeat(2, 1fr); }
+  .dev-camada { grid-template-columns: 1fr; gap: 0.5rem; }
+  .dev-projeto, .dev-videos { padding: 1.25rem; }
+  .dev-subtitulo { margin-top: 3rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dev-site { transition: none; }
+  .dev-site:hover { transform: none; }
+}
+
+/* os títulos das seções novas sempre à esquerda (o global centralizava alguns h2) */
+.dev-cabecalho, .dev-cabecalho h2, .dev-cabecalho p { text-align: left; margin-left: 0; }
+
+/* celular: os 12 setores em duas colunas (em uma só a página passava de 23 mil pixels) */
+@media (max-width: 640px) {
+  .dev-setores { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
+  .dev-setor { padding: 0.9rem; }
+  .dev-setor h4 { font-size: 0.92rem; }
+  .dev-setor p { font-size: 0.8rem; line-height: 1.4; }
+}
+
+/* revisão de 27/11 ─ contraste dos textos pequenos em azul e o <p> global (centralizado, max-width, margem embaixo) */
+.dev-rotulo, .dev-camada-nome, .dev-passo, .dev-link, .hero-eyebrow { color: var(--primary-text); }
+.dev-secao p, .dev-numeros p { max-width: none; margin-left: 0; margin-right: 0; }
+.dev-setor p, .dev-seguranca p, .dev-processo p, .dev-origem p, .dev-papel, .dev-nota { margin-bottom: 0; }
+.dev-projeto p, .dev-videos p { margin-bottom: 1.25rem; }

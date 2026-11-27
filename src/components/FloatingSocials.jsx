@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { CONTATO } from '../data/dev';
 import './FloatingSocials.css';
 
 const FloatingSocials = () => {
@@ -13,7 +14,7 @@ const FloatingSocials = () => {
             <div className="social-options">
                 {/* LinkedIn */}
                 <a
-                    href="https://www.linkedin.com/in/julio-c%C3%A9sar-8a9018258/"
+                    href={CONTATO.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="fab-item linkedin-fab"
@@ -26,7 +27,7 @@ const FloatingSocials = () => {
 
                 {/* Instagram */}
                 <a
-                    href="https://instagram.com/juliocs.mkt"
+                    href={CONTATO.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="fab-item instagram-fab"
@@ -39,7 +40,7 @@ const FloatingSocials = () => {
 
                 {/* WhatsApp */}
                 <a
-                    href="https://wa.me/5582991480837?text=Ol%C3%A1%20vim%20pelo%20seu%20portf%C3%B3lio%2C%20me%20interessei%20pelos%20seus%20servi%C3%A7os%2C%20queria%20saber%20de%20valores!"
+                    href={CONTATO.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="fab-item whatsapp-fab"

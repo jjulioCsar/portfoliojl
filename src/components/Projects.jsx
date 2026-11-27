@@ -1,49 +1,39 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import useScrollReveal from '../hooks/useScrollReveal';
 import { projectsData } from '../data/projectsData';
 import './Projects.css';
 
+/**
+ * Marketing e design — área SECUNDÁRIA do portfólio (27/11/2026). Cartões compactos em grade: antes cada case era um
+ * bloco do tamanho da tela e esta parte ocupava mais espaço do que os sistemas.
+ */
 const Projects = () => {
-  useScrollReveal();
-
   const projectsList = Object.values(projectsData);
 
   return (
-    <section id="projects" className="projects">
+    <section id="marketing" className="projects">
       <div className="container">
         <div className="projects-header reveal" style={{ marginBottom: '2rem' }}>
-          <span className="section-subtitle">Experiência Aplicada</span>
-          <h2>Projetos & Atuação Estratégica</h2>
+          <span className="section-subtitle">Também faço</span>
+          <h2>Marketing e design</h2>
           <p>
-            Minha atuação prática e resultados tangíveis estruturados para diferentes segmentos do mercado. Escolha um projeto para acessar os detalhes e métricas da operação.
+            Antes do código, trabalhei com marca, conteúdo e tráfego pago para indústrias e negócios locais. É por isso que os sistemas que eu faço pensam em quem vai usar.
           </p>
         </div>
 
-        <div className="projects-blocks">
-          {projectsList.map((project, index) => (
-            <Link key={project.id} to={`/project/${project.id}`} style={{ textDecoration: 'none' }}>
-              <div
-                className={`project-block ${index % 2 !== 0 ? 'reverse' : ''} css-hover-lift`}
-                style={{ opacity: 1, transform: 'none' }}
-              >
-                <div className="project-info">
-                  <h3>{project.sector} <br /><span style={{ fontSize: '1rem', color: 'var(--text-secondary)', fontWeight: 'normal' }}>{project.subtitle}</span></h3>
-                  <p className="project-desc">
-                    {project.listDesc}
-                  </p>
-                  <div className="case-cta-link">
-                    <span>Ver Case Completo</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-                  </div>
-                </div>
-                <div className="project-visual">
-                  <img src={project.heroImage} alt={`Logo ${project.subtitle}`} className="project-logo-img" />
-                </div>
-              </div>
-            </Link>
+        <ul className="mkt-grade">
+          {projectsList.map((project) => (
+            <li key={project.id} className="reveal">
+              <Link to={`/project/${project.id}`} className="mkt-card">
+                <div className="mkt-logo"><img src={project.heroImage} alt={`Logo ${project.subtitle}`} loading="lazy" decoding="async" /></div>
+                <span className="mkt-setor">{project.sector}</span>
+                <h3>{project.subtitle}</h3>
+                <p>{project.listDesc}</p>
+                <span className="mkt-link">Ver case</span>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

@@ -2,29 +2,29 @@ import phLogo from '../assets/logos/LOGO PHJOIAS.jpg';
 import techLogo from '../assets/logos/TECHPLAST LOGO BRANCA.png';
 import tampLogo from '../assets/logos/1.png';
 import injetechLogo from '../assets/logos/LOGO INJETECH.png';
-import taywanLogo from '../assets/logos/logo_taywan.png';
-import truckTampImage from '../assets/cases/truck-tamp.png';
-import truckTechImage from '../assets/cases/truck-tech.png';
+import taywanLogo from '../assets/logos/logo_taywan.webp';
+import truckTampImage from '../assets/cases/truck-tamp.webp';
+import truckTechImage from '../assets/cases/truck-tech.webp';
 
 // Taywan
-import tw1 from '../assets/projects/taywan/TW 1 (1).jpg';
-import tw2 from '../assets/projects/taywan/TW 2 (1).jpg';
-import tw3 from '../assets/projects/taywan/TW 3 (1).jpg';
-import tw4 from '../assets/projects/taywan/TW 4 (1).jpg';
-import twBeforeAfter from '../assets/projects/taywan/Group 505.png';
-import twApp from '../assets/projects/taywan/app taywan.png';
+import tw1 from '../assets/projects/taywan/TW 1 (1).webp';
+import tw2 from '../assets/projects/taywan/TW 2 (1).webp';
+import tw3 from '../assets/projects/taywan/TW 3 (1).webp';
+import tw4 from '../assets/projects/taywan/TW 4 (1).webp';
+import twBeforeAfter from '../assets/projects/taywan/Group 505.webp';
+import twApp from '../assets/projects/taywan/app taywan.webp';
 
 // Recanto
-import recantoLogo from '../assets/projects/recanto/logo-high.png';
-import recanto1 from '../assets/projects/recanto/Frame.png';
-import recanto2 from '../assets/projects/recanto/Frame-1.png';
-import recanto3 from '../assets/projects/recanto/Frame-2.png';
+import recantoLogo from '../assets/projects/recanto/logo-high.webp';
+import recanto1 from '../assets/projects/recanto/Frame.webp';
+import recanto2 from '../assets/projects/recanto/Frame-1.webp';
+import recanto3 from '../assets/projects/recanto/Frame-2.webp';
 
 // Teo Motos
 import teoLogo from '../assets/projects/teomotos/LOGO.jpg';
 import teo1 from '../assets/projects/teomotos/perfil.jpeg';
-import teo2 from '../assets/projects/teomotos/capa-reels.jpg';
-import teo3 from '../assets/projects/teomotos/site-mockup.png';
+import teo2 from '../assets/projects/teomotos/capa-reels.webp';
+import teo3 from '../assets/projects/teomotos/site-mockup.webp';
 
 export const projectsData = {
     'tech-plast': {

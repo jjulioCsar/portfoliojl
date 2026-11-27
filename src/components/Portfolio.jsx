@@ -1,5 +1,4 @@
 import React from 'react';
-import useScrollReveal from '../hooks/useScrollReveal';
 import './Portfolio.css';
 
 // Importing assets for the carousel
@@ -11,15 +10,15 @@ import img5 from '../assets/webp/POST 1 TAMP.webp';
 import img6 from '../assets/webp/POST 1 TECH.webp';
 import img7 from '../assets/webp/CAPA ANUNCIO PROMOÇÃO - SEM VIP.webp';
 import img8 from '../assets/webp/79.webp';
-import injetech1 from '../assets/projects/injetech-1.png';
-import injetech2 from '../assets/projects/injetech-2.png';
-import injetech3 from '../assets/projects/injetech-3.png';
-import injetech4 from '../assets/projects/injetech-4.png';
-import tw1 from '../assets/projects/taywan/TW 1 (1).jpg';
-import tw2 from '../assets/projects/taywan/TW 2 (1).jpg';
-import tw3 from '../assets/projects/taywan/TW 3 (1).jpg';
-import tw4 from '../assets/projects/taywan/TW 4 (1).jpg';
-import recanto3 from '../assets/projects/recanto/Frame-2.png';
+import injetech1 from '../assets/projects/injetech-1.webp';
+import injetech2 from '../assets/projects/injetech-2.webp';
+import injetech3 from '../assets/projects/injetech-3.webp';
+import injetech4 from '../assets/projects/injetech-4.webp';
+import tw1 from '../assets/projects/taywan/TW 1 (1).webp';
+import tw2 from '../assets/projects/taywan/TW 2 (1).webp';
+import tw3 from '../assets/projects/taywan/TW 3 (1).webp';
+import tw4 from '../assets/projects/taywan/TW 4 (1).webp';
+import recanto3 from '../assets/projects/recanto/Frame-2.webp';
 
 const portfolioImages = [
     { id: 1, src: injetech1, title: "Post Injetech 1", category: "DESIGN" },
@@ -42,7 +41,6 @@ const portfolioImages = [
 ];
 
 const Portfolio = ({ openLightbox }) => {
-    useScrollReveal();
     const scrollRef = React.useRef(null);
 
     // Duplicate the list for infinite scroll effect
@@ -63,9 +61,9 @@ const Portfolio = ({ openLightbox }) => {
     return (
         <section id="portfolio" className="portfolio">
             <div className="portfolio-header reveal">
-                <span className="section-subtitle">Meu Trabalho Visual</span>
-                <h2>Portfólio Estratégico</h2>
-                <p>Curadoria de artes, anúncios e identidades visuais focadas em performance.</p>
+                <span className="section-subtitle">Design</span>
+                <h2>Peças e identidades visuais</h2>
+                <p>Uma amostra das artes, anúncios e marcas que criei.</p>
             </div>
 
             <div className="portfolio-carousel-wrapper">
@@ -76,19 +74,20 @@ const Portfolio = ({ openLightbox }) => {
                 <div className="portfolio-carousel-container" ref={scrollRef}>
                     <div className="portfolio-track">
                         {extendedList.map((item, index) => (
-                            <div
+                            <button
+                                type="button"
                                 key={`${item.id}-${index}`}
                                 className="portfolio-card css-hover-lift"
                                 onClick={() => openLightbox(item.src)}
-                                style={{ cursor: 'pointer' }}
+                                aria-label={`Ampliar: ${item.title}`}
                             >
                                 <div className="portfolio-card-inner">
-                                    <img src={item.src} alt={item.title} className="portfolio-card-img" />
+                                    <img loading="lazy" decoding="async" src={item.src} alt={item.title} className="portfolio-card-img" />
                                     <div className="portfolio-card-overlay">
                                         <span className="portfolio-category">{item.category}</span>
                                     </div>
                                 </div>
-                            </div>
+                            </button>
                         ))}
                     </div>
                 </div>

@@ -1,0 +1,60 @@
+/* Página de case de marketing e design (27/11/2026). Mesmo visual das seções de desenvolvedor. */
+.case-pagina { padding: 8rem 0 4rem; }
+.case-pagina p { max-width: none; margin-left: 0; margin-right: 0; }
+
+.case-voltar { display: inline-flex; align-items: center; gap: 0.5rem; color: var(--text-main); text-decoration: none; font-weight: 600; padding: 0.6rem 1rem; border-radius: 999px; border: var(--bento-border); min-height: 44px; }
+.case-voltar:hover, .case-voltar:focus-visible { border-color: rgba(65,105,225,.6); }
+
+.case-rotulo { display: inline-block; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.8rem; letter-spacing: 0.06em; color: var(--primary-text); margin-bottom: 0.75rem; }
+
+.case-topo { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; padding-bottom: 3rem; border-bottom: var(--bento-border); }
+.case-topo h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.02; margin-bottom: 0.5rem; text-transform: none; }
+.case-titulo { font-size: 1.25rem; color: var(--text-main); font-weight: 600; margin-bottom: 1rem; }
+.case-contexto { color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.75rem; }
+.case-logo { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; border-radius: var(--bento-radius); border: var(--bento-border); background: var(--bg-card); padding: 2.5rem; }
+.case-logo img { max-width: 100%; max-height: 200px; width: auto; height: auto; object-fit: contain; }
+
+.case-corpo { display: flex; flex-direction: column; gap: 3.5rem; padding-top: 3rem; }
+.case-bloco h2 { font-size: 1.5rem; margin-bottom: 1.25rem; text-align: left; }
+
+.case-lista { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+.case-lista li { padding: 1rem 1.25rem; border-radius: 14px; border: var(--bento-border); background: var(--bg-card); color: var(--text-main); line-height: 1.5; }
+
+.case-numeros { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.case-numeros li { padding: 1.5rem; border-radius: 18px; border: var(--bento-border); background: var(--bg-card); display: flex; flex-direction: column; gap: 0.3rem; }
+.case-numeros strong { font-size: 2.4rem; font-weight: 900; line-height: 1; }
+.case-numeros span { color: var(--text-main); font-weight: 600; }
+.case-numeros small { color: var(--text-secondary); }
+
+.case-comparacao { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem; }
+.case-barras { padding: 1.5rem; border-radius: 18px; border: var(--bento-border); background: var(--bg-card); }
+.case-barras h3 { font-size: 1.05rem; margin-bottom: 1rem; }
+.case-barra { display: grid; grid-template-columns: 70px 1fr auto; gap: 0.75rem; align-items: center; margin-bottom: 0.6rem; font-size: 0.9rem; color: var(--text-secondary); }
+.case-barra > div { height: 10px; border-radius: 5px; background: rgba(255,255,255,.06); overflow: hidden; }
+.case-barra i { display: block; height: 100%; background: rgba(255,255,255,.35); border-radius: 5px; }
+.case-barra.durante i { background: var(--primary-color); }
+.case-barra b { color: var(--text-main); font-variant-numeric: tabular-nums; }
+.case-ganho { margin-top: 0.75rem; color: var(--primary-text); font-weight: 600; font-size: 0.95rem; }
+
+.case-destaque { margin: 0; padding: 1.75rem 2rem; border-left: 3px solid var(--primary-color); background: var(--bg-card); border-radius: 0 18px 18px 0; color: var(--text-main); font-size: 1.15rem; line-height: 1.7; }
+
+.case-galeria { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.case-galeria.uma { grid-template-columns: 1fr; max-width: 900px; }
+.case-galeria button { display: block; width: 100%; padding: 0; border: var(--bento-border); border-radius: 16px; overflow: hidden; background: none; cursor: zoom-in; }
+.case-galeria button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+.case-galeria img { display: block; width: 100%; height: auto; }
+.case-galeria span { display: block; margin-top: 0.5rem; color: var(--text-secondary); font-size: 0.9rem; }
+
+.case-outros { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.case-outros a { display: flex; flex-direction: column; padding: 1.25rem; border-radius: 16px; border: var(--bento-border); background: var(--bg-card); color: inherit; text-decoration: none; transition: var(--transition); }
+.case-outros a:hover, .case-outros a:focus-visible { border-color: rgba(65,105,225,.5); }
+.case-outros strong { font-size: 1.1rem; }
+
+@media (max-width: 900px) {
+  .case-topo { grid-template-columns: 1fr; gap: 2rem; }
+  .case-logo { aspect-ratio: auto; padding: 2rem; }
+  .case-lista, .case-galeria, .case-comparacao, .case-outros { grid-template-columns: 1fr; }
+}
+
+/* os blocos são <section>: tira o padding grande que o global dá a toda section */
+.case-pagina section.case-bloco { padding: 0; }
