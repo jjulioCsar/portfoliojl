@@ -285,3 +285,9 @@
         font-size: 1.5rem;
     }
 }
+/* Portfólio de desenvolvedor (27/11/2026): só a formação na grade (as tecnologias têm seção própria) */
+.bento-education-grid { grid-template-columns: 1fr; }
+.formation-card { grid-row: auto; }
+/* o cartão do certificado virou <button> (teclado): tira o visual padrão do botão */
+button.cert-card { width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+button.cert-card:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }

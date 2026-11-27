@@ -538,3 +538,17 @@
 .btn-back { display: inline-flex; align-items: center; gap: 8px; padding: 0.6rem 1.25rem; font-size: 0.9rem; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: var(--text-main); }
 .btn-back:hover { background: rgba(255, 255, 255, 0.1); border-color: var(--primary-color); }
 
+
+/* Marketing e design como área secundária (27/11/2026): grade compacta */
+.mkt-grade { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.mkt-card { display: flex; flex-direction: column; gap: 0.4rem; height: 100%; padding: 1.25rem; border-radius: 18px; border: var(--bento-border); background: var(--bg-card); color: inherit; text-decoration: none; transition: var(--transition); }
+.mkt-card:hover, .mkt-card:focus-visible { border-color: rgba(65,105,225,.5); transform: translateY(-3px); }
+.mkt-logo { height: 72px; display: flex; align-items: center; margin-bottom: 0.5rem; }
+.mkt-logo img { max-height: 72px; max-width: 160px; width: auto; height: auto; object-fit: contain; }
+.mkt-setor { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.75rem; color: var(--primary-color); }
+.mkt-card h3 { font-size: 1.15rem; }
+.mkt-card p { color: var(--text-secondary); font-size: 0.92rem; line-height: 1.5; flex: 1; }
+.mkt-link { color: var(--primary-color); font-weight: 600; font-size: 0.9rem; }
+@media (max-width: 1024px) { .mkt-grade { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .mkt-grade { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .mkt-card { transition: none; } .mkt-card:hover { transform: none; } }

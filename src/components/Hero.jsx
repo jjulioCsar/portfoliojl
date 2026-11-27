@@ -1,6 +1,7 @@
 import React from 'react';
 import useScrollReveal from '../hooks/useScrollReveal';
 import fotoPerfilPNG from '../assets/personal/PERFIL_INSTA-removebg-preview.png';
+import { CONTATO } from '../data/dev';
 import './Hero.css';
 
 const Hero = () => {
@@ -12,21 +13,23 @@ const Hero = () => {
 
             <div className="container hero-container">
                 <div className="hero-content">
+                    <span className="hero-eyebrow reveal">Desenvolvedor de sistemas</span>
                     <h1 className="hero-title reveal">
-                        Bem-vindo! Descubra como transformo marcas com <span>Marketing & Design Funcional</span>
+                        Eu construo os sistemas que fazem <span>a indústria funcionar.</span>
                     </h1>
                     <p className="hero-description reveal delay-100">
-                        Role para baixo, conheça meus serviços e veja de perto as estratégias que geram resultado no mundo real.
+                        Criei do zero o TP System, que roda o dia a dia de duas indústrias com mais de 300 funcionários:
+                        qualidade, produção, manutenção, RH, compras, logística e IA, num sistema só.
                     </p>
-                    <div className="hero-cta reveal delay-200" style={{ gap: '2rem' }}>
-                        <a href="https://wa.me/5582991480837?text=Ol%C3%A1%20vim%20pelo%20seu%20portf%C3%B3lio%2C%20me%20interessei%20pelos%20seus%20servi%C3%A7os%2C%20queria%20saber%20de%20valores!" target="_blank" rel="noopener noreferrer" aria-label="Iniciar Projeto via WhatsApp" className="btn btn-primary btn-glow">Iniciar Projeto</a>
-                        <a href="#projects" aria-label="Ver seção de projetos" className="btn btn-outline">Ver Projetos</a>
+                    <div className="hero-cta reveal delay-200">
+                        <a href="#tp-system" className="btn btn-primary btn-glow">Ver o TP System</a>
+                        <a href={CONTATO.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline">GitHub</a>
                     </div>
                 </div>
 
                 <div className="hero-visual reveal delay-100">
                     <div className="hero-image-wrapper">
-                        <img src={fotoPerfilPNG} alt="Júlio César" className="hero-main-photo" />
+                        <img src={fotoPerfilPNG} alt="Júlio César" className="hero-main-photo" fetchPriority="high" />
                         <div className="hero-photo-fade"></div>
                     </div>
                 </div>

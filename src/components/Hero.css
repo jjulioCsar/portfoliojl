@@ -161,18 +161,6 @@
 
     .hero-cta {
         display: flex !important;
-        flex-direction: row !important;
-        /* Force side-by-side */
-        flex-wrap: nowrap !important;
-        /* No wrapping */
-        gap: 1.5rem !important;
-        /* Substantial gap even on mobile */
-        justify-content: center;
-        width: 100%;
-    }
-
-    .hero-cta {
-        display: flex !important;
         flex-direction: column !important;
         gap: 1rem !important;
         justify-content: center;
@@ -224,3 +212,13 @@
         font-size: 0.8rem;
     }
 }
+/* Rótulo acima do título (portfólio de desenvolvedor, 27/11/2026) */
+.hero-eyebrow {
+    display: inline-block;
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 0.9rem;
+    letter-spacing: 0.08em;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+.hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }

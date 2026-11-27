@@ -20,9 +20,12 @@ const ProjectDetail = () => {
     const project = projectsData[id];
 
     // Scroll to top when page loads
+    // Volta ao topo e troca o título da aba a cada case aberto (antes só no primeiro).
     useEffect(() => {
         window.scrollTo(0, 0);
-    }, []);
+        if (project) document.title = `${project.subtitle} | Júlio César`;
+        return () => { document.title = 'Júlio César | Desenvolvedor de Sistemas'; };
+    }, [id, project]);
 
     if (!project) {
         return <Navigate to="/" replace />; 
