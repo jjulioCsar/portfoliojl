@@ -552,3 +552,6 @@
 @media (max-width: 1024px) { .mkt-grade { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .mkt-grade { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .mkt-card { transition: none; } .mkt-card:hover { transform: none; } }
+
+.mkt-setor, .mkt-link { color: var(--primary-text); }
+.mkt-card p { max-width: none; margin: 0; }

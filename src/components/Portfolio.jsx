@@ -1,5 +1,4 @@
 import React from 'react';
-import useScrollReveal from '../hooks/useScrollReveal';
 import './Portfolio.css';
 
 // Importing assets for the carousel
@@ -42,7 +41,6 @@ const portfolioImages = [
 ];
 
 const Portfolio = ({ openLightbox }) => {
-    useScrollReveal();
     const scrollRef = React.useRef(null);
 
     // Duplicate the list for infinite scroll effect
@@ -76,11 +74,12 @@ const Portfolio = ({ openLightbox }) => {
                 <div className="portfolio-carousel-container" ref={scrollRef}>
                     <div className="portfolio-track">
                         {extendedList.map((item, index) => (
-                            <div
+                            <button
+                                type="button"
                                 key={`${item.id}-${index}`}
                                 className="portfolio-card css-hover-lift"
                                 onClick={() => openLightbox(item.src)}
-                                style={{ cursor: 'pointer' }}
+                                aria-label={`Ampliar: ${item.title}`}
                             >
                                 <div className="portfolio-card-inner">
                                     <img loading="lazy" decoding="async" src={item.src} alt={item.title} className="portfolio-card-img" />
@@ -88,7 +87,7 @@ const Portfolio = ({ openLightbox }) => {
                                         <span className="portfolio-category">{item.category}</span>
                                     </div>
                                 </div>
-                            </div>
+                            </button>
                         ))}
                     </div>
                 </div>

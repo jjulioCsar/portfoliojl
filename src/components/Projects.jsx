@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import useScrollReveal from '../hooks/useScrollReveal';
 import { projectsData } from '../data/projectsData';
 import './Projects.css';
 
@@ -9,7 +8,6 @@ import './Projects.css';
  * bloco do tamanho da tela e esta parte ocupava mais espaço do que os sistemas.
  */
 const Projects = () => {
-  useScrollReveal();
   const projectsList = Object.values(projectsData);
 
   return (

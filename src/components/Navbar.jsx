@@ -38,7 +38,7 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${scrolled ? 'scrolled' : ''}`} aria-label="Navegação principal">
             <div className="container navbar-container">
-                <a href="#hero" className="logo" aria-label="Júlio César — início">
+                <a href="#hero" className="logo" aria-label="Júlio César, início">
                     <img src={logoSemCor} alt="" className="logo-img" />
                 </a>
 

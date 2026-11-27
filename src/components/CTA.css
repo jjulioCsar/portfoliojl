@@ -139,3 +139,21 @@
         justify-content: center;
     }
 }
+/* GitHub com cara própria (antes usava o estilo do LinkedIn) */
+.btn-github {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    transition: var(--transition);
+}
+.btn-github:hover, .btn-github:focus-visible {
+    background-color: #fff;
+    color: #050505;
+    transform: translateY(-5px);
+}

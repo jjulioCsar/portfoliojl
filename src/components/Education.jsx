@@ -1,5 +1,4 @@
 import React from 'react';
-import useScrollReveal from '../hooks/useScrollReveal';
 import './Education.css';
 
 import cert1 from '../assets/certificates/CERTIFICADO CURSO SENAI I.A.webp';
@@ -41,7 +40,6 @@ const educationData = [
 ];
 
 const Education = ({ openLightbox }) => {
-    useScrollReveal();
 
     return (
         <section id="education" className="education">

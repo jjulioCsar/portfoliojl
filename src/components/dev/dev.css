@@ -126,3 +126,9 @@
   .dev-setor h4 { font-size: 0.92rem; }
   .dev-setor p { font-size: 0.8rem; line-height: 1.4; }
 }
+
+/* revisão de 27/11 ─ contraste dos textos pequenos em azul e o <p> global (centralizado, max-width, margem embaixo) */
+.dev-rotulo, .dev-camada-nome, .dev-passo, .dev-link, .hero-eyebrow { color: var(--primary-text); }
+.dev-secao p, .dev-numeros p { max-width: none; margin-left: 0; margin-right: 0; }
+.dev-setor p, .dev-seguranca p, .dev-processo p, .dev-origem p, .dev-papel, .dev-nota { margin-bottom: 0; }
+.dev-projeto p, .dev-videos p { margin-bottom: 1.25rem; }

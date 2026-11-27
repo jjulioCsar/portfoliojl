@@ -8,7 +8,7 @@ import Portfolio from '../components/Portfolio';
 import CTA from '../components/CTA';
 import Footer from '../components/Footer';
 import Lightbox from '../components/common/Lightbox';
-import FloatingSocials from '../components/FloatingSocials';
+import useScrollReveal from '../hooks/useScrollReveal';
 
 /**
  * Portfólio de DESENVOLVEDOR DE SISTEMAS (27/11/2026). Ordem: quem sou → resultados → o case principal → outros
@@ -16,6 +16,8 @@ import FloatingSocials from '../components/FloatingSocials';
  */
 const Home = () => {
     const [lightbox, setLightbox] = useState({ isOpen: false, image: null });
+    // Uma chamada só, para a página inteira (revisão de 27/11: chamado em 9 componentes, um desligava os outros).
+    useScrollReveal();
 
     return (
         <>
@@ -35,7 +37,6 @@ const Home = () => {
             <Footer />
 
             <Lightbox isOpen={lightbox.isOpen} image={lightbox.image} onClose={() => setLightbox({ isOpen: false, image: null })} />
-            <FloatingSocials />
         </>
     );
 };

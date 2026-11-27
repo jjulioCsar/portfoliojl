@@ -1,11 +1,9 @@
 import React from 'react';
-import useScrollReveal from '../hooks/useScrollReveal';
 import fotoPerfilPNG from '../assets/personal/PERFIL_INSTA-removebg-preview.png';
 import { CONTATO } from '../data/dev';
 import './Hero.css';
 
 const Hero = () => {
-    useScrollReveal();
 
     return (
         <section id="hero" className="hero">

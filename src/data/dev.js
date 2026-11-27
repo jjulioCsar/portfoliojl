@@ -12,6 +12,8 @@ import siteInjetech from '../assets/sites/injetech.webp';
 import siteTeo from '../assets/sites/teomotos.webp';
 import siteRecanto from '../assets/sites/recanto.webp';
 import siteMoon from '../assets/sites/moon.webp';
+import siteLsr from '../assets/sites/lsr.webp';
+import siteMyBoss from '../assets/sites/mybossclub.webp';
 import appTaywan from '../assets/projects/taywan/app taywan.webp';
 import reelErp from '../assets/tpsystem/erp.webp';
 import reelFabrica from '../assets/tpsystem/fabrica.webp';
@@ -34,8 +36,8 @@ export const NUMEROS = [
 
 export const TP_SYSTEM = {
     resumo:
-        'Duas indústrias de embalagens plásticas controlavam qualidade, produção, manutenção, RH e compras em planilhas, papel e grupos de WhatsApp. Eu criei, do zero, o sistema que juntou tudo isso num lugar só — e que hoje roda o dia a dia das fábricas, 24 horas por dia.',
-    papel: 'Criei a arquitetura e escrevi a maior parte do código (cerca de 95% dos commits). Desde o meio do projeto, divido o desenvolvimento com mais um programador.',
+        'Duas indústrias de embalagens plásticas controlavam qualidade, produção, manutenção, RH e compras em planilhas, papel e grupos de WhatsApp. Eu criei, do zero, o sistema que juntou tudo isso num lugar só. Hoje ele roda o dia a dia de fábricas que trabalham em três turnos.',
+    papel: 'Criei a arquitetura e conduzo o desenvolvimento (cerca de 95% dos commits), com fluxo assistido por IA, revisão de código automatizada e uma suíte de testes que barra regressões. Desde o meio do projeto, divido o trabalho com mais um programador.',
     tamanho: [
         { valor: '185', rotulo: 'telas' },
         { valor: '296', rotulo: 'rotas de API' },
@@ -49,7 +51,7 @@ export const TP_SYSTEM = {
         { nome: 'Produção', faz: 'Lançamento de produção, apontamento do turno ao vivo, OEE, carga máquina e composição de insumos.' },
         { nome: 'Manutenção', faz: 'Ordens de serviço, preventivas geradas por plano mestre, peças e estoque, disponibilidade das máquinas.' },
         { nome: 'Segurança do Trabalho', faz: 'Fichas de EPI com assinatura, acidentes, extintores e treinamentos.' },
-        { nome: 'Recursos Humanos', faz: 'Colaboradores, documentos, ponto, ASO, transferências entre empresas — com dado pessoal cifrado.' },
+        { nome: 'Recursos Humanos', faz: 'Colaboradores, documentos, ponto, ASO, transferências entre empresas, com dado pessoal cifrado.' },
         { nome: 'Compras', faz: 'Solicitações com aprovação por alçada, cotações, fornecedores e pedidos ligados ao ERP.' },
         { nome: 'Logística', faz: 'Frota, fretes, rastreamento dos caminhões e vistoria de retorno.' },
         { nome: 'Comercial', faz: 'Pedidos, faixa de preço por tipo de carga e carteira dos vendedores.' },
@@ -66,16 +68,16 @@ export const TP_SYSTEM = {
         { camada: 'IA', itens: ['Assistente com ferramentas fechadas (Gemini)', 'Leitura automática de documentos', 'Custo de cada chamada medido'] },
     ],
     seguranca: [
-        { titulo: 'Acesso no banco, não só na tela', texto: 'Cada tabela tem Row Level Security: a pessoa só lê e grava o que a empresa e a alçada dela permitem — mesmo que alguém chame a API direto.' },
+        { titulo: 'Acesso no banco, não só na tela', texto: 'Cada tabela tem Row Level Security: a pessoa só lê e grava o que a empresa e a alçada dela permitem, mesmo que alguém chame a API direto.' },
         { titulo: 'Dado pessoal cifrado', texto: 'CPF e PIS ficam cifrados com AES-256-GCM e são buscados por índice cego. Arquivos do RH só abrem por link assinado.' },
         { titulo: 'Nada apagado some', texto: 'Uma lixeira auditada guarda a linha inteira antes de qualquer exclusão, com quem apagou, quando e por quê.' },
         { titulo: 'A fábrica não para', texto: 'Cópia diária num banco reserva separado, aviso se a cópia falhar e modo de emergência para continuar trabalhando nele.' },
         { titulo: 'Integração sem porta aberta', texto: 'O ERP da fábrica empurra os dados para a nuvem com chave; a nuvem nunca entra na rede da empresa.' },
-        { titulo: '15 mil testes antes de subir', texto: 'Cada publicação passa por checagem de tipos, regras de hooks e mais de 15 mil testes — vários feitos para quebrar quando alguém muda uma regra sem declarar.' },
+        { titulo: '15 mil testes antes de subir', texto: 'Cada publicação passa por checagem de tipos, regras de hooks e mais de 15 mil testes. Vários foram feitos para quebrar quando alguém muda uma regra sem declarar.' },
     ],
     ia: [
         'Assistente que responde a cada setor com os dados do próprio sistema, usando só consultas fechadas e respeitando a permissão de quem pergunta.',
-        'Robô que lê o erro registrado, corrige em uma branch, roda os testes e publica — dentro de uma cerca que ele não pode atravessar.',
+        'Robô que lê o erro registrado, corrige em uma branch e roda os testes. Conserto pequeno e só de código ele publica sozinho; o que mexe em banco, permissão ou segurança espera a minha aprovação.',
         'Toda entrega passa por revisão de código de duas IAs diferentes antes de ir para produção.',
     ],
     origem:
@@ -90,6 +92,7 @@ export const PROJETOS = [
         stack: ['PHP', 'CodeIgniter 4', 'Docker', 'JavaScript'],
         imagem: siteMoon,
         url: 'https://mooonerp.vercel.app/',
+        rotuloLink: 'Ver a apresentação',
     },
     {
         nome: 'Team Taywan',
@@ -114,10 +117,12 @@ export const VIDEOS = {
 
 export const SITES = [
     { nome: 'Techplast', texto: 'Site institucional de indústria de embalagens.', imagem: siteTech, url: 'https://www.techplastembalagens.com.br' },
-    { nome: 'Tamplast', texto: 'Site e catálogo de fechamentos plásticos.', imagem: siteTamp, url: 'https://www.tampplast.com.br' },
+    { nome: 'TampPlast', texto: 'Site e catálogo de fechamentos plásticos.', imagem: siteTamp, url: 'https://www.tampplast.com.br' },
     { nome: 'Injetech', texto: 'Site da divisão de injeção plástica do grupo.', imagem: siteInjetech, url: 'https://www.injetechbrasil.com.br' },
     { nome: 'Teo Motos', texto: 'Vitrine de estoque de motos com busca.', imagem: siteTeo, url: 'https://www.teomotos.com.br' },
     { nome: 'Recanto Feijoeiro', texto: 'Cardápio digital interativo.', imagem: siteRecanto, url: 'https://recantofeijoeiro.com.br' },
+    { nome: 'LSR Contabilidade', texto: 'Site de escritório de contabilidade, com captação de clientes.', imagem: siteLsr, url: 'https://lsrcontabilidade.com.br/' },
+    { nome: 'My Boss Club', texto: 'Página de links de barbearia com plano de assinatura e unidades.', imagem: siteMyBoss, url: 'https://mybossclub-linktree.vercel.app/' },
 ];
 
 export const STACK = [
@@ -133,6 +138,6 @@ export const STACK = [
 export const PROCESSO = [
     { titulo: 'Vou até onde o trabalho acontece', texto: 'Antes de desenhar tela, entendo o processo com quem faz: o chão de fábrica, o comprador, o RH.' },
     { titulo: 'Modelo os dados e as permissões', texto: 'Quem vê o quê, quem aprova o quê. A regra mora no banco e em funções testadas, não espalhada nas telas.' },
-    { titulo: 'Testo antes de publicar', texto: 'Tipos, testes automatizados e revisão de código antes de cada publicação — e publicação em janelas, para não atrapalhar quem está trabalhando.' },
+    { titulo: 'Testo antes de publicar', texto: 'Tipos, testes automatizados e revisão de código antes de cada publicação, que sai em horários combinados para não atrapalhar quem está trabalhando.' },
     { titulo: 'Mantenho no ar', texto: 'Erros de produção viram alerta, as sugestões de quem usa chegam pelo próprio sistema e o que se usa de verdade é medido tela a tela.' },
 ];

@@ -9,7 +9,7 @@ const Footer = () => {
             <div className="container footer-container">
                 <div className="footer-top">
                     <div className="footer-brand">
-                        <a href="/" className="logo" aria-label="Júlio César — página inicial">
+                        <a href="/" className="logo" aria-label="Júlio César, página inicial">
                             <img src={logoSemCor} alt="" className="footer-logo-img" />
                         </a>
                         <p className="footer-bio">

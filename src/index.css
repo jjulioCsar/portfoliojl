@@ -10,6 +10,8 @@
   --primary-color: #4169E1;
   /* Royal Blue */
   --primary-glow: rgba(65, 105, 225, 0.3);
+  /* azul para TEXTO pequeno: o #4169E1 sobre o preto dá ~4,3:1, abaixo do 4,5:1 (revisão de 27/11) */
+  --primary-text: #7d9bff;
 
   --text-main: #ffffff;
   --text-secondary: #c0c0c0;

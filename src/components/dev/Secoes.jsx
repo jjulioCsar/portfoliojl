@@ -1,5 +1,4 @@
 import React from 'react';
-import useScrollReveal from '../../hooks/useScrollReveal';
 import { NUMEROS, TP_SYSTEM, PROJETOS, VIDEOS, SITES, STACK, PROCESSO, CONTATO } from '../../data/dev';
 import './dev.css';
 
@@ -18,7 +17,6 @@ const Seta = () => (
 
 /* ═══ Resultados: a faixa logo abaixo do topo ═══ */
 export const Numeros = () => {
-    useScrollReveal();
     return (
         <section className="dev-numeros" aria-label="Resultados">
             <div className="container dev-numeros-grade">
@@ -36,7 +34,6 @@ export const Numeros = () => {
 
 /* ═══ O case principal ═══ */
 export const TPSystem = () => {
-    useScrollReveal();
     return (
         <section id="tp-system" className="dev-secao">
             <div className="container">
@@ -103,7 +100,6 @@ export const TPSystem = () => {
 
 /* ═══ Outros sistemas, a série de vídeos e os sites ═══ */
 export const Projetos = () => {
-    useScrollReveal();
     return (
         <section id="projetos" className="dev-secao dev-secao-alt">
             <div className="container">
@@ -118,7 +114,7 @@ export const Projetos = () => {
                                 <h3>{p.nome}</h3>
                                 <p>{p.texto}</p>
                                 <ul className="dev-chips">{p.stack.map((s) => <li key={s}>{s}</li>)}</ul>
-                                <a href={p.url} target="_blank" rel="noopener noreferrer" className="dev-link">Ver no ar <Seta /></a>
+                                <a href={p.url} target="_blank" rel="noopener noreferrer" className="dev-link">{p.rotuloLink || 'Ver no ar'} <Seta /></a>
                             </div>
                         </article>
                     ))}
@@ -158,11 +154,10 @@ export const Projetos = () => {
 
 /* ═══ Tecnologias ═══ */
 export const Stack = () => {
-    useScrollReveal();
     return (
         <section id="stack" className="dev-secao">
             <div className="container">
-                <Cabecalho rotulo="Tecnologias" titulo="O que eu uso no dia a dia" texto="As ferramentas dos sistemas que estão em produção — não uma lista de cursos." />
+                <Cabecalho rotulo="Tecnologias" titulo="O que eu uso no dia a dia" texto="As ferramentas dos sistemas que estão em produção, não uma lista de cursos." />
                 <div className="dev-stack">
                     {STACK.map((g) => (
                         <div key={g.grupo} className="dev-stack-grupo reveal">
@@ -178,7 +173,6 @@ export const Stack = () => {
 
 /* ═══ Como eu trabalho ═══ */
 export const Processo = () => {
-    useScrollReveal();
     return (
         <section id="processo" className="dev-secao dev-secao-alt">
             <div className="container">
