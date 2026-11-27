@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Júlio César · Desenvolvedor de Sistemas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+  /* Currículo em uma coluna, texto de verdade (lido por sistemas de recrutamento), A4. Fonte do PDF: este arquivo. */
+  @page { size: A4; margin: 10mm 12mm 9mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', Arial, sans-serif; color: #1b2233; font-size: 8.9pt; line-height: 1.33; }
+  a { color: inherit; text-decoration: none; }
+  .azul { color: #2f55d4; }
+  header { border-bottom: 2px solid #2f55d4; padding-bottom: 8px; margin-bottom: 10px; }
+  h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
+  .cargo { font-size: 11pt; font-weight: 600; color: #2f55d4; margin-top: 2px; }
+  .contato { margin-top: 6px; font-size: 8.8pt; color: #4a5368; }
+  .contato .sep { color: #b8bfcc; }
+  h2 { font-size: 8.4pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #2f55d4; margin: 9px 0 4px; }
+  p { margin: 0; }
+  .item { margin-bottom: 5px; break-inside: avoid; }
+  .linha { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+  .titulo { font-weight: 700; font-size: 10pt; }
+  .quando { color: #6b7385; font-size: 8.6pt; white-space: nowrap; }
+  .onde { color: #4a5368; font-size: 8.9pt; }
+  ul { margin: 3px 0 0 14px; }
+  li { margin-bottom: 1.5px; }
+  .numeros { display: flex; gap: 8px; margin: 5px 0 2px; }
+  .numeros div { flex: 1; border: 1px solid #dfe4ee; border-radius: 6px; padding: 5px 8px; }
+  .numeros b { display: block; font-size: 12.5pt; font-weight: 800; color: #1b2233; line-height: 1.1; }
+  .numeros span { font-size: 7.8pt; color: #6b7385; }
+  .skills p { margin-bottom: 1px; }
+  .skills b { font-weight: 700; }
+  .duas { display: block; }
+  .inline .item { display: inline; margin-right: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Júlio César</h1>
+  <p class="cargo">Desenvolvedor de Sistemas</p>
+  <p class="contato">
+    Maceió, AL <span class="sep">|</span> <a href="mailto:jc.csar7@gmail.com">jc.csar7@gmail.com</a> <span class="sep">|</span> (82) 99148-0837 <span class="sep">|</span>
+    <a href="https://www.linkedin.com/in/juliodevmkt/">linkedin.com/in/juliodevmkt</a> <span class="sep">|</span> <a href="https://github.com/jjulioCsar">github.com/jjulioCsar</a> <span class="sep">|</span> <a href="https://www.portfolio.juliocesar.site/">portfolio.juliocesar.site</a>
+  </p>
+</header>
+
+<h2>Resumo</h2>
+<p>Desenvolvedor de sistemas. Criei e conduzo o desenvolvimento do <b>TP System</b>, o sistema de gestão que roda duas indústrias com mais de 300 funcionários: qualidade, produção, manutenção, RH, segurança do trabalho, compras, logística, comercial e diretoria num só lugar. Trabalho com Next.js, TypeScript e PostgreSQL, com IA aplicada ao dia a dia da empresa. A base em marketing me dá visão de produto: entendo o processo com quem usa antes de desenhar a tela.</p>
+
+<h2>Experiência</h2>
+<div class="item">
+  <div class="linha"><span class="titulo">Analista de Marketing e Tecnologia</span><span class="quando">ago 2026 a atual</span></div>
+  <p class="onde">Grupo Tech (Tech Plast e TampPlast), CLT, Maceió</p>
+  <div class="numeros">
+    <div><b>12</b><span>setores no sistema</span></div>
+    <div><b>185</b><span>telas</span></div>
+    <div><b>296</b><span>rotas de API</span></div>
+    <div><b>15 mil+</b><span>testes automatizados</span></div>
+  </div>
+  <ul>
+    <li>Criei do zero o <b>TP System</b>, iniciado ainda como Assistente e no ar desde jun/2026: arquitetura, banco de dados, telas e integrações. Cerca de 95% dos commits, com fluxo assistido por IA e revisão automatizada de código.</li>
+    <li>Segurança no banco: controle de acesso por empresa e por alçada (Row Level Security), dado pessoal cifrado (AES-256), lixeira auditada, banco reserva com cópia diária e modo de emergência.</li>
+    <li>IA: assistente que responde a cada setor com dados do sistema usando consultas fechadas, leitura automática de documentos e um robô que corrige erros em branch e roda os testes.</li>
+    <li>Integração com o ERP da fábrica por conectores que enviam os dados com chave, sem abrir porta no servidor; automação que substituiu a conciliação manual mensal de compras.</li>
+    <li>Responsável também pelo marketing do grupo: campanhas, tráfego pago e análise de métricas. Promovido de Assistente pelos resultados do setor e pelo sistema.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="linha"><span class="titulo">Assistente de Marketing</span><span class="quando">jun 2025 a ago 2026</span></div>
+  <p class="onde">Tech Plast, CLT, Maceió</p>
+  <ul>
+    <li>Estruturei o setor de marketing do zero: de 114 mil visualizações no primeiro mês a 1,8 milhão no semestre, e leads B2B +66%.</li>
+    <li>Desenvolvi os sites institucionais das empresas do grupo.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="linha"><span class="titulo">Desenvolvimento e marketing, freelance</span><span class="quando">2025 a atual</span></div>
+  <ul>
+    <li><b>Team Taywan:</b> plataforma de assessoria fitness, web e app Android (React, Supabase, Capacitor).</li>
+    <li><b>Teo Motos, LSR Contabilidade e My Boss Club:</b> sites e páginas de conversão, com tráfego pago.</li>
+    <li><b>PH Joias:</b> marketing e tráfego pago para varejo online.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="linha"><span class="titulo">Início de carreira</span><span class="quando">2020 a 2025</span></div>
+  <p class="onde">Assistente administrativo (aprendiz) na Tech Plast e vendedor no varejo.</p>
+</div>
+
+<h2>Projetos</h2>
+<div class="item"><span class="titulo">MOON ERP</span> <span class="onde">· modernização de ERP SaaS em camadas: PDV, estoque, financeiro e emissão fiscal (PHP, CodeIgniter, Docker).</span></div>
+<div class="item"><span class="titulo">Série de vídeos em código</span> <span class="onde">· Reels feitos com React e Remotion, legenda sincronizada a partir da voz transcrita localmente (Whisper).</span></div>
+
+<div class="duas">
+  <div>
+    <h2>Formação</h2>
+    <div class="item"><span class="titulo">Técnico em Desenvolvimento Web</span> <span class="onde">· SENAI Alagoas · fev 2022 a nov 2024</span></div>
+    <div class="item"><span class="titulo">Tecnólogo em Marketing</span> <span class="onde">· Estácio · em andamento</span></div>
+    <h2>Certificados</h2>
+    <p class="onde">Inteligência Artificial na Prática (IEL/AL, 2025) · Desvendando a Indústria 4.0, Modelagem de Projetos de Inovação e mais dois (SENAI/AL, 2024) · Social Media (O Novo Mercado, 2026)</p>
+  </div>
+  <div class="skills">
+    <h2>Competências</h2>
+    <p><b>Front-end:</b> TypeScript, JavaScript, React, Next.js, Tailwind, PWA</p>
+    <p><b>Back-end e dados:</b> PostgreSQL, Supabase, Row Level Security, Node.js, APIs REST, PHP, Python, MySQL</p>
+    <p><b>IA:</b> Gemini, assistentes com ferramentas, leitura de documentos, Whisper</p>
+    <p><b>Qualidade e infra:</b> Jest, Git, Vercel, Docker, notificações push</p>
+    <p><b>Mobile e vídeo:</b> Capacitor (Android), Remotion, FFmpeg</p>
+    <p><b>Marketing:</b> Meta Ads, Google Ads, métricas, design</p>
+    <p><b>Idiomas:</b> português nativo, inglês básico a intermediário</p>
+  </div>
+</div>
+</body>
+</html>

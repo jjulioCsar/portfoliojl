@@ -30,7 +30,9 @@ const Footer = () => {
                     <div className="footer-links">
                         <h4>Contato</h4>
                         <ul>
+                            <li><a href={`mailto:${CONTATO.email}`}>{CONTATO.email}</a></li>
                             <li><a href={CONTATO.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                            <li><a href={CONTATO.curriculo} target="_blank" rel="noopener noreferrer">Currículo (PDF)</a></li>
                             <li><a href={CONTATO.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
                             <li><a href={CONTATO.github} target="_blank" rel="noopener noreferrer">GitHub</a></li>
                             <li><a href={CONTATO.instagram} target="_blank" rel="noopener noreferrer">Instagram</a></li>

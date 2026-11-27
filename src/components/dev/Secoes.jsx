@@ -1,5 +1,6 @@
 import React from 'react';
 import { NUMEROS, TP_SYSTEM, PROJETOS, VIDEOS, SITES, STACK, PROCESSO, CONTATO } from '../../data/dev';
+import Arquitetura from './Arquitetura';
 import './dev.css';
 
 /** Cabeçalho de seção: rótulo em mono + título + texto opcional. */
@@ -63,7 +64,8 @@ export const TPSystem = () => {
                 </ul>
 
                 <h3 className="dev-subtitulo reveal">Por dentro</h3>
-                <div className="dev-arquitetura reveal" role="list" aria-label="Arquitetura em camadas">
+                <div className="reveal"><Arquitetura /></div>
+                <div className="dev-arquitetura dev-arquitetura-celular reveal" role="list" aria-label="Arquitetura em camadas">
                     {TP_SYSTEM.arquitetura.map((c) => (
                         <div key={c.camada} className="dev-camada" role="listitem">
                             <span className="dev-camada-nome">{c.camada}</span>

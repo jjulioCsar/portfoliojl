@@ -21,6 +21,7 @@ const Hero = () => {
                     </p>
                     <div className="hero-cta reveal delay-200">
                         <a href="#tp-system" className="btn btn-primary btn-glow">Ver o TP System</a>
+                        <a href={CONTATO.curriculo} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Currículo (PDF)</a>
                         <a href={CONTATO.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline">GitHub</a>
                     </div>
                 </div>
