@@ -22,7 +22,7 @@ const educationData = [
     {
         degree: "Técnico em Desenvolvimento Web",
         school: "SENAI Alagoas",
-        period: "2023 - 2024",
+        period: "2022 - 2024",
         highlights: ["Front-end e UI/UX", "Projetos reais"]
     },
     {

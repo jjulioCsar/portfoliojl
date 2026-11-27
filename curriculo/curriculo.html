@@ -7,16 +7,16 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
   /* Currículo em uma coluna, texto de verdade (lido por sistemas de recrutamento), A4. Fonte do PDF: este arquivo. */
-  @page { size: A4; margin: 11mm 13mm 10mm; }
+  @page { size: A4; margin: 10mm 12mm 9mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: 'Inter', Arial, sans-serif; color: #1b2233; font-size: 9.1pt; line-height: 1.36; }
+  body { font-family: 'Inter', Arial, sans-serif; color: #1b2233; font-size: 8.9pt; line-height: 1.33; }
   a { color: inherit; text-decoration: none; }
   .azul { color: #2f55d4; }
   header { border-bottom: 2px solid #2f55d4; padding-bottom: 8px; margin-bottom: 10px; }
   h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1.05; }
   .cargo { font-size: 11pt; font-weight: 600; color: #2f55d4; margin-top: 2px; }
   .contato { margin-top: 6px; font-size: 8.8pt; color: #4a5368; }
-  .contato span + span::before { content: "  |  "; color: #b8bfcc; }
+  .contato .sep { color: #b8bfcc; }
   h2 { font-size: 8.4pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: #2f55d4; margin: 9px 0 4px; }
   p { margin: 0; }
   .item { margin-bottom: 5px; break-inside: avoid; }
@@ -26,14 +26,14 @@
   .onde { color: #4a5368; font-size: 8.9pt; }
   ul { margin: 3px 0 0 14px; }
   li { margin-bottom: 1.5px; }
-  .numeros { display: flex; gap: 8px; margin: 6px 0 3px; }
+  .numeros { display: flex; gap: 8px; margin: 5px 0 2px; }
   .numeros div { flex: 1; border: 1px solid #dfe4ee; border-radius: 6px; padding: 5px 8px; }
   .numeros b { display: block; font-size: 12.5pt; font-weight: 800; color: #1b2233; line-height: 1.1; }
   .numeros span { font-size: 7.8pt; color: #6b7385; }
-  .skills p { margin-bottom: 2px; }
+  .skills p { margin-bottom: 1px; }
   .skills b { font-weight: 700; }
-  .duas { display: flex; gap: 22px; }
-  .duas > div { flex: 1; }
+  .duas { display: block; }
+  .inline .item { display: inline; margin-right: 14px; }
 </style>
 </head>
 <body>
@@ -41,7 +41,8 @@
   <h1>Júlio César</h1>
   <p class="cargo">Desenvolvedor de Sistemas</p>
   <p class="contato">
-    <span>Maceió, AL</span><span>jc.csar7@gmail.com</span><span>(82) 99148-0837</span><span>linkedin.com/in/juliodevmkt</span><span>github.com/jjulioCsar</span><span>portfolio.juliocesar.site</span>
+    Maceió, AL <span class="sep">|</span> <a href="mailto:jc.csar7@gmail.com">jc.csar7@gmail.com</a> <span class="sep">|</span> (82) 99148-0837 <span class="sep">|</span>
+    <a href="https://www.linkedin.com/in/juliodevmkt/">linkedin.com/in/juliodevmkt</a> <span class="sep">|</span> <a href="https://github.com/jjulioCsar">github.com/jjulioCsar</a> <span class="sep">|</span> <a href="https://www.portfolio.juliocesar.site/">portfolio.juliocesar.site</a>
   </p>
 </header>
 
@@ -59,7 +60,7 @@
     <div><b>15 mil+</b><span>testes automatizados</span></div>
   </div>
   <ul>
-    <li>Criei do zero o <b>TP System</b> (no ar desde jun/2026): arquitetura, banco de dados, telas e integrações. Cerca de 95% dos commits, com fluxo assistido por IA e revisão automatizada de código.</li>
+    <li>Criei do zero o <b>TP System</b>, iniciado ainda como Assistente e no ar desde jun/2026: arquitetura, banco de dados, telas e integrações. Cerca de 95% dos commits, com fluxo assistido por IA e revisão automatizada de código.</li>
     <li>Segurança no banco: controle de acesso por empresa e por alçada (Row Level Security), dado pessoal cifrado (AES-256), lixeira auditada, banco reserva com cópia diária e modo de emergência.</li>
     <li>IA: assistente que responde a cada setor com dados do sistema usando consultas fechadas, leitura automática de documentos e um robô que corrige erros em branch e roda os testes.</li>
     <li>Integração com o ERP da fábrica por conectores que enviam os dados com chave, sem abrir porta no servidor; automação que substituiu a conciliação manual mensal de compras.</li>
@@ -94,8 +95,8 @@
 <div class="duas">
   <div>
     <h2>Formação</h2>
-    <div class="item"><span class="titulo">Técnico em Desenvolvimento Web</span><br><span class="onde">SENAI Alagoas · 2022 a 2024</span></div>
-    <div class="item"><span class="titulo">Tecnólogo em Marketing</span><br><span class="onde">Estácio · em andamento</span></div>
+    <div class="item"><span class="titulo">Técnico em Desenvolvimento Web</span> <span class="onde">· SENAI Alagoas · fev 2022 a nov 2024</span></div>
+    <div class="item"><span class="titulo">Tecnólogo em Marketing</span> <span class="onde">· Estácio · em andamento</span></div>
     <h2>Certificados</h2>
     <p class="onde">Inteligência Artificial na Prática (IEL/AL, 2025) · Desvendando a Indústria 4.0, Modelagem de Projetos de Inovação e mais dois (SENAI/AL, 2024) · Social Media (O Novo Mercado, 2026)</p>
   </div>

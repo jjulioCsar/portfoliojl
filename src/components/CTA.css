@@ -157,3 +157,7 @@
     color: #050505;
     transform: translateY(-5px);
 }
+
+@media (max-width: 600px) {
+    .btn-github { width: 100%; justify-content: center; }
+}
